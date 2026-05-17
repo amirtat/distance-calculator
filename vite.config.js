@@ -17,7 +17,8 @@ export default defineConfig({
         background_color: '#f8fafc',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
+        start_url: '/distance-calculator/',
+        scope: '/distance-calculator/',
         icons: [
           {
             src: '/icon-192.png',
